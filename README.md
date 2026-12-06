@@ -24,15 +24,15 @@ Text to engine-ready asset pack in six steps: requirement → structured asset c
 
 ## Demo videos
 
-Full product walkthrough:
+Full product walkthrough — click the cover to play (1:52):
 
-<video src="https://github.com/KevinShavv/ensemble/releases/download/v1.0/Ensemble-promo-demo.mp4" controls width="640"></video>
+[![Ensemble product film](docs/cover-ensemble.jpg)](https://github.com/KevinShavv/ensemble/releases/download/v1.0/Ensemble-promo-demo.mp4)
 
-PasteSlot (copy-paste tool) trailer:
+PasteSlot (copy-paste tool) trailer — click the cover to play (0:43):
 
-<video src="https://github.com/KevinShavv/ensemble/releases/download/v1.0/PasteSlot-promo-zh-1080p60.mp4" controls width="640"></video>
+[![PasteSlot trailer](docs/cover-pasteslot.jpg)](https://github.com/KevinShavv/ensemble/releases/download/v1.0/PasteSlot-promo-zh-1080p60.mp4)
 
-If the player does not load, download the files from the [v1.0 release assets](https://github.com/KevinShavv/ensemble/releases/tag/v1.0).
+Both files are also attached to the [v1.0 release](https://github.com/KevinShavv/ensemble/releases/tag/v1.0).
 
 ## Downloads — v1.0
 
@@ -92,15 +92,15 @@ On first launch with no chat model available, a setup wizard opens: pick a platf
 
 ## 宣传视频
 
-完整产品演示：
+完整产品演示 —— 点击封面播放（1 分 52 秒）：
 
-<video src="https://github.com/KevinShavv/ensemble/releases/download/v1.0/Ensemble-promo-demo.mp4" controls width="640"></video>
+[![Ensemble 产品短片](docs/cover-ensemble.jpg)](https://github.com/KevinShavv/ensemble/releases/download/v1.0/Ensemble-promo-demo.mp4)
 
-PasteSlot（复制粘贴工具）宣传片：
+PasteSlot（复制粘贴工具）宣传片 —— 点击封面播放（43 秒）：
 
-<video src="https://github.com/KevinShavv/ensemble/releases/download/v1.0/PasteSlot-promo-zh-1080p60.mp4" controls width="640"></video>
+[![PasteSlot 宣传片](docs/cover-pasteslot.jpg)](https://github.com/KevinShavv/ensemble/releases/download/v1.0/PasteSlot-promo-zh-1080p60.mp4)
 
-若播放器未加载，请到 [v1.0 Release 附件](https://github.com/KevinShavv/ensemble/releases/tag/v1.0) 下载观看。
+两个文件同时附在 [v1.0 Release](https://github.com/KevinShavv/ensemble/releases/tag/v1.0) 页面。
 
 ## 下载 · v1.0
 
