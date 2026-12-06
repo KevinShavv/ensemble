@@ -1,0 +1,5 @@
+9a3292acc8d1b1e5117aba4fe47c57d74077525ab609c4944152048000f01f7a *Ensemble-0.27.4-arm64.dmg
+cba7a2e7b76f15a0e5bb050817bd4e0c12fd9878823baeac52cd42497be43a9b *Ensemble-Setup-0.27.4-x64.exe
+f48aca32b4fd8d70b12b5ef7fb977d450d95a892cccd60aadf13c9be32d31335 *PasteSlot（复制粘贴工具）/Ensemble-0.27.4-win-x64.zip
+f64c8c7e10bdda90579a02a135ad666eb7c6ce8c394220959815dfffb2dc871a *Ensemble宣传演示视频.mp4
+954328de9cc370e27cc33d89e8336775faf6ad4e370e6933dcfb596f8b729eaa *PasteSlot（复制粘贴工具）/PasteSlot-宣传片-中文版-1080p60.mp4
