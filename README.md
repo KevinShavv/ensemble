@@ -24,9 +24,9 @@ Text to engine-ready asset pack in six steps: requirement → structured asset c
 
 ## Demo video
 
-`media/Ensemble宣传演示视频.mp4` — full product walkthrough.
+`Ensemble-promo-demo.mp4` — full product walkthrough.
 
-`media/PasteSlot-宣传片-中文版-1080p60.mp4` — PasteSlot (copy-paste tool) trailer.
+`PasteSlot-promo-zh-1080p60.mp4` — PasteSlot (copy-paste tool) trailer.
 
 ## Downloads — v1.0
 
@@ -86,9 +86,9 @@ On first launch with no chat model available, a setup wizard opens: pick a platf
 
 ## 宣传视频
 
-`media/Ensemble宣传演示视频.mp4` —— 完整产品演示。
+`Ensemble-promo-demo.mp4` —— 完整产品演示。
 
-`media/PasteSlot-宣传片-中文版-1080p60.mp4` —— PasteSlot（复制粘贴工具）宣传片。
+`PasteSlot-promo-zh-1080p60.mp4` —— PasteSlot（复制粘贴工具）宣传片。
 
 ## 下载 · v1.0
 
