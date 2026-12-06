@@ -22,11 +22,17 @@ Text to engine-ready asset pack in six steps: requirement → structured asset c
 - **Ecosystem & connectors** — asset library (10 sources, 5 categories, licence normalisation), 19 connectors (Blender, UE5, Figma, CapCut, FFmpeg, Suno…), 12 team roles, and a standard-protocol server exposing 21 tools so an editor or terminal can call it.
 - **Two ways to work** — canvas mode (split nodes, swap models, attach gates, rerun only the failed segment); one-sentence mode (describe the goal, the orchestrator proposes a graph for your confirmation, then applies and runs it).
 
-## Demo video
+## Demo videos
 
-`Ensemble-promo-demo.mp4` — full product walkthrough.
+Full product walkthrough:
 
-`PasteSlot-promo-zh-1080p60.mp4` — PasteSlot (copy-paste tool) trailer.
+<video src="https://github.com/KevinShavv/ensemble/releases/download/v1.0/Ensemble-promo-demo.mp4" controls width="640"></video>
+
+PasteSlot (copy-paste tool) trailer:
+
+<video src="https://github.com/KevinShavv/ensemble/releases/download/v1.0/PasteSlot-promo-zh-1080p60.mp4" controls width="640"></video>
+
+If the player does not load, download the files from the [v1.0 release assets](https://github.com/KevinShavv/ensemble/releases/tag/v1.0).
 
 ## Downloads — v1.0
 
@@ -86,9 +92,15 @@ On first launch with no chat model available, a setup wizard opens: pick a platf
 
 ## 宣传视频
 
-`Ensemble-promo-demo.mp4` —— 完整产品演示。
+完整产品演示：
 
-`PasteSlot-promo-zh-1080p60.mp4` —— PasteSlot（复制粘贴工具）宣传片。
+<video src="https://github.com/KevinShavv/ensemble/releases/download/v1.0/Ensemble-promo-demo.mp4" controls width="640"></video>
+
+PasteSlot（复制粘贴工具）宣传片：
+
+<video src="https://github.com/KevinShavv/ensemble/releases/download/v1.0/PasteSlot-promo-zh-1080p60.mp4" controls width="640"></video>
+
+若播放器未加载，请到 [v1.0 Release 附件](https://github.com/KevinShavv/ensemble/releases/tag/v1.0) 下载观看。
 
 ## 下载 · v1.0
 
